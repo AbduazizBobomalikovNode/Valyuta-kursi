@@ -1,5 +1,7 @@
 # Valyuta kursi
 
+📖 **Batafsil maqola (o'zbekcha):** [Valyuta kursi: banklar kursini bitta Telegram chatga yig‘ganim](https://blog.abdusoft.uz/valyuta-kursi-telegram-bot)
+
 O'zbekiston banklarining valyuta kurslarini bir joyga yig'adigan Telegram bot — grafik va kalkulyatorlari bilan.
 
 ---
